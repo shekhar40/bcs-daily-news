@@ -31,6 +31,15 @@ CREDITS = [
      "licence": "CC BY-SA 4.0",
      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "changes": "Citations moved to links; items sorted into two lists."},
+    {"name": "Wikipedia: Bangladesh by year, Selected anniversaries",
+     "url": "https://en.wikipedia.org/wiki/Wikipedia:Selected_anniversaries",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "changes": "Citations removed; selected by date."},
+    {"name": "The Conversation", "url": "https://theconversation.com/",
+     "licence": "CC BY-ND 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+     "changes": "Headlines and links only."},
     {"name": "Global Voices", "url": "https://globalvoices.org/",
      "licence": "CC BY 3.0",
      "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
@@ -154,6 +163,52 @@ def news_for(day):
     return parse_events(data["parse"]["text"], day)
 
 
+def parse_timeline(page, year, first, last):
+    """Dated bullets of "<year> in Bangladesh" from [first] to [last]."""
+    news = []
+    for item in re.findall(r"(?s)<li[^>]*>(.*?)</li>", page):
+        text = clean(re.sub(r"<[^>]+>", "", re.sub(r"(?s)<sup.*?</sup>|<style.*?</style>", "",
+                                                   item)))
+        match = re.match(r"(\d{1,2}) ([A-Z][a-z]+)(?: ?[–-] ?\d{1,2} [A-Z][a-z]+)? ?[–-] ?(.{30,})",
+                         text)
+        if not match:
+            continue
+        try:
+            day = datetime.strptime(f"{match[1]} {match[2]} {year}", "%d %B %Y")
+        except ValueError:
+            continue
+        day = day.strftime("%Y-%m-%d")
+        if first <= day <= last:
+            news.append({
+                "id": f"by-{day}-" + re.sub(r"\W+", "", match[3].lower())[:40],
+                "area": "bangladesh", "subjectId": "pre.bangladesh", "section": "",
+                "topic": "", "text": match[3], "date": day, "sources": [],
+                "credit": "Wikipedia",
+                "creditUrl": f"https://en.wikipedia.org/wiki/{year}_in_Bangladesh"})
+    return news
+
+
+def timeline(first, last):
+    year = last[:4]
+    data = api("en.wikipedia.org", action="parse", prop="text", redirects=1,
+               page=f"{year} in Bangladesh")
+    return parse_timeline(data["parse"]["text"], year, first, last)
+
+
+def history(today):
+    """What happened on this date, as chosen by Wikipedia's editors."""
+    month, day = today[5:7], today[8:]
+    data = json.loads(fetch("https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/"
+                            f"{month}/{day}"))
+    name = datetime.strptime(today, "%Y-%m-%d").strftime("%B") + f"_{int(day)}"
+    events = [e for e in data["selected"] if isinstance(e.get("year"), int) and e.get("text")]
+    return [{"id": f"otd-{today}-{e['year']}-{i}", "area": "history",
+             "subjectId": "pre.international", "section": "", "topic": str(e["year"]),
+             "text": clean(e["text"]), "date": today, "sources": [], "credit": "Wikipedia",
+             "creditUrl": f"https://en.wikipedia.org/wiki/{name}"}
+            for i, e in enumerate(events[:12])]
+
+
 # --- Opinion --------------------------------------------------------------
 
 def parse_feed(xml, language):
@@ -177,6 +232,27 @@ def parse_feed(xml, language):
                 get("{http://purl.org/rss/1.0/modules/content/}encoded"))),
         })
     return items
+
+
+def parse_atom(xml, source, limit):
+    """Headlines of an Atom feed."""
+    atom = "{http://www.w3.org/2005/Atom}"
+    items = []
+    for entry in ElementTree.fromstring(xml).iter(atom + "entry"):
+        link = entry.find(f"{atom}link[@rel='alternate']")
+        url = link.get("href", "") if link is not None else ""
+        published = entry.findtext(atom + "published") or ""
+        if not url.startswith("https://") or not published:
+            continue
+        author = clean(entry.findtext(f"{atom}author/{atom}name") or "")
+        items.append({
+            "id": "op-" + re.sub(r"\W+", "-", url.split("//", 1)[1]).strip("-"),
+            "title": clean(entry.findtext(atom + "title") or ""),
+            "author": author.split(",")[0], "url": url, "language": "en",
+            "source": source,
+            "date": datetime.fromisoformat(published.replace("Z", "+00:00"))
+                    .astimezone(DHAKA).strftime("%Y-%m-%d")})
+    return items[:limit]
 
 
 # --- Words ----------------------------------------------------------------
@@ -234,7 +310,7 @@ def bengali_entry(wikitext):
     return entry[1].lower(), meaning, related("syn"), related("ant")
 
 
-def pick_english(text, dictionary, used, rng, count=5):
+def pick_english(text, dictionary, used, rng, count=8):
     candidates = english_words(text, dictionary, used, rng)[:50]
     pages = wiktionary(candidates) if candidates else {}
     words = []
@@ -250,7 +326,7 @@ def pick_english(text, dictionary, used, rng, count=5):
     return words
 
 
-def pick_bangla(text, used, rng, count=3):
+def pick_bangla(text, used, rng, count=5):
     found = sorted(set(re.findall(r"[\u0980-\u09ff]{5,}", text)) - used)
     rng.shuffle(found)
     words, spare = [], []
@@ -286,7 +362,10 @@ def recent(limit):
 
 def validate(content):
     for item in content["news"]:
-        assert item["text"] and item["sources"] and item["area"], item
+        assert item["text"] and item["area"], item
+        assert item["sources"] or item["id"].startswith("by-"), item
+    for item in content["history"]:
+        assert item["text"] and item["topic"], item
     for item in content["opinion"]:
         assert item["title"] and item["url"].startswith("https://"), item
     for item in content["words"]:
@@ -303,19 +382,28 @@ def main(today):
     dictionary = json.loads((ROOT / "dictionary.json").read_text("utf8"))
     yesterday = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
 
+    told = {i["id"] for d in earlier for i in d["news"]}
+    oldest = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
     news = attempt("news", lambda: news_for(yesterday), [])
+    # Editors add these days or weeks later, so older dates are looked at again.
+    news += [i for i in attempt("timeline", lambda: timeline(oldest, yesterday), [])
+             if i["id"] not in told]
+    past = attempt("history", lambda: history(today), [])
     english = attempt("opinion en", lambda: parse_feed(
         fetch("https://globalvoices.org/feed/"), "en"), [])
     bangla = attempt("opinion bn", lambda: parse_feed(
         fetch("https://bn.globalvoices.org/feed/"), "bn"), [])
+    local = attempt("opinion bangladesh", lambda: parse_feed(fetch(
+        "https://globalvoices.org/-/world/south-asia/bangladesh/feed/"), "en"), [])
+    others = attempt("opinion conversation", lambda: parse_atom(fetch(
+        "https://theconversation.com/global/articles.atom"), "The Conversation", 15), [])
     words = attempt("words en", lambda: pick_english(
         " ".join(i["_body"] for i in english), dictionary, used, rng), [])
     words += attempt("words bn", lambda: pick_bangla(
         " ".join(i["_body"] for i in bangla), used, rng), [])
-    opinion = [{k: v for k, v in i.items() if k != "_body"}
-               for i in (*bangla, *english) if i["id"] not in shown]
-    oldest = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
-    content = {"date": today, "news": news,
+    opinion = {i["id"]: {k: v for k, v in i.items() if k != "_body"}
+               for i in (*bangla, *local, *english, *others) if i["id"] not in shown}.values()
+    content = {"date": today, "news": news, "history": past,
                "opinion": [i for i in opinion if i["date"] >= oldest],
                "words": words, "credits": CREDITS}
     validate(content)

@@ -54,6 +54,25 @@ class DailyTest(unittest.TestCase):
         self.assertEqual(items[0]["date"], "2026-01-03")
         self.assertEqual(items[0]["title"], "A ‘title’")
 
+    def test_timeline_keeps_dated_events_in_range(self):
+        page = ("<ul><li>1 January – Too old, but otherwise a fine sample event.</li>"
+                "<li>5 March – A sample event in <a href='/x'>Dhaka</a> with a source."
+                "<sup>[1]</sup></li><li>30 February – A date that does not exist at all here.</li>"
+                "<li>A bullet with no date in it whatsoever, only text.</li></ul>")
+        items = daily.parse_timeline(page, "2026", "2026-02-01", "2026-03-31")
+        self.assertEqual([(i["date"], i["text"]) for i in items],
+                         [("2026-03-05", "A sample event in Dhaka with a source.")])
+
+    def test_atom_gives_headlines_only(self):
+        feed = """<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>One</title>
+<link rel="alternate" href="https://example.org/1"/><published>2026-01-02T20:00:00Z</published>
+<author><name>A Writer, Professor</name></author><content>secret</content></entry>
+<entry><title>Bad</title><link rel="alternate" href="http://example.org/2"/></entry></feed>"""
+        items = daily.parse_atom(feed, "Example", 5)
+        self.assertEqual([(i["title"], i["author"], i["date"]) for i in items],
+                         [("One", "A Writer", "2026-01-03")])
+        self.assertNotIn("secret", json.dumps(items))
+
     def test_dictionary_parsing(self):
         self.assertEqual(daily.bengali_translations(DROUGHT, "noun"), ["খরা"])
         self.assertEqual(daily.bengali_translations(DROUGHT, "verb"), [])

@@ -15,6 +15,8 @@ Only sources that allow republishing are used.
 | Source | Used for | Licence |
 |---|---|---|
 | [Wikipedia, Portal:Current events](https://en.wikipedia.org/wiki/Portal:Current_events) | News | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Wikipedia, [year in Bangladesh](https://en.wikipedia.org/wiki/2026_in_Bangladesh) and [selected anniversaries](https://en.wikipedia.org/wiki/Wikipedia:Selected_anniversaries) | News and history | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [The Conversation](https://theconversation.com/) | Opinion headlines and links | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) |
 | [Global Voices](https://globalvoices.org/) | Opinion headlines and links | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | [Open English WordNet 2024](https://en-word.net/) | English words (`dictionary.json`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Wiktionary](https://en.wiktionary.org/) | Bangla words and translations | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
