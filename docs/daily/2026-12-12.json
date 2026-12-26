@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-12",
+ "news": [
+  {
+   "id": "wp-2026-12-11-1",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Armed attacks and conflicts",
+   "topic": "Zaporizhzhia strikes, Russian attacks on civilians in the Russo-Ukrainian war",
+   "text": "Russian airstrikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.com/news/articles/cm782y0v445do"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-2",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Armed attacks and conflicts",
+   "topic": "Russo-Ukrainian war",
+   "text": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-3",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Armed attacks and conflicts",
+   "topic": "United States strikes on alleged drug traffickers during Operation Southern Spear",
+   "text": "The American military launches a missile strike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-4",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Armed attacks and conflicts",
+   "topic": "Gaza war",
+   "text": "Israeli military attacks kill eight people and injure 18 others in Gaza.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aje.news/vryjwf?update=5235178"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-5",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Disasters and accidents",
+   "topic": "",
+   "text": "A Somali Armed Forces helicopter crashes near Baidoa, South West State, Somalia, killing thirteen people.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-6",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Health and environment",
+   "topic": "",
+   "text": "The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026, more than triple the 2025 figures. The government plans to declare a public health emergency.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-7",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Law and crime",
+   "topic": "2026 Australian cyberattacks",
+   "text": "Australian hardware chain Bunnings announces 70,000 customers' records have been hacked.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-8",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Law and crime",
+   "topic": "2026 Milwaukee mosque shooting",
+   "text": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-9",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Politics and elections",
+   "topic": "2026 Indonesian vice-presidential election",
+   "text": "Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-10",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Sports",
+   "topic": "2026–27 Grand Prix of Figure Skating Final",
+   "text": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  },
+  {
+   "id": "wp-2026-12-11-11",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Sports",
+   "topic": "2023 Indian wrestlers' protest",
+   "text": "The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight requirements at the 2024 Summer Olympics.",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "name": "AFP via France 24",
+     "url": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+  }
+ ],
+ "opinion": [],
+ "words": [],
+ "credits": [
+  {
+   "name": "Wikipedia: Portal:Current events",
+   "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Citations moved to links; items sorted into two lists."
+  },
+  {
+   "name": "Global Voices",
+   "url": "https://globalvoices.org/",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "changes": "Headlines and links only."
+  },
+  {
+   "name": "Open English WordNet 2024",
+   "url": "https://en-word.net/",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "changes": "Shortened to one sense."
+  },
+  {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Shortened to one sense."
+  }
+ ]
+}
