@@ -342,6 +342,50 @@ def pick_bangla(text, used, rng, count=5):
     return (words + spare)[:count]
 
 
+# --- Next BCS -------------------------------------------------------------
+
+PSC = "https://bpsc.gov.bd"
+PSC_PAGES = [
+    "/pages/psc-exams?filters=%7B%22exam_type%22%3A%20%22691995ee933eb65569ddc1ba%22%7D",
+    "/pages/notices",
+]
+
+
+def parse_notices(page):
+    """Titles, dates and links of the BCS notices in a table of the PSC site."""
+    notices = []
+    page = re.sub(r"(?s)<!--.*?-->", "", page)
+    for row in re.findall(r'(?s)<tr class="table-tr">(.*?)</tr>', page):
+        title = re.search(r'(?s)data-column="title"[^>]*>(.*?)</td>', row)
+        day = re.search(r"([০-৯]{2})-([০-৯]{2})-([০-৯]{4})", row)
+        path = re.search(r'href="(/pages/[^"]+)"', row)
+        if not (title and day and path):
+            continue
+        title = clean(re.sub(r"<[^>]+>", " ", title[1]))
+        if not re.search(r"বি\.?\s*সি\.?\s*এস", title):
+            continue
+        notices.append({"title": title,
+                        "date": "-".join(str(int(p)).zfill(2) for p in reversed(day.groups())),
+                        "url": PSC + urllib.parse.quote(html.unescape(path[1]), safe="/%")})
+    return notices
+
+
+def next_bcs(today):
+    """Writes docs/bcs.json: what is known about the next BCS, checked by hand in
+    next_bcs.json, and the latest notices of the PSC site."""
+    file = OUT / "bcs.json"
+    old = json.loads(file.read_text("utf8")) if file.exists() else {"notices": []}
+    found = {n["url"]: n for n in old["notices"]}
+    for path in PSC_PAGES:
+        found.update({n["url"]: n for n in attempt(
+            "psc " + path.split("?")[0], lambda: parse_notices(fetch(PSC + path).decode("utf8")),
+            [])})
+    notices = sorted(found.values(), key=lambda n: n["date"], reverse=True)[:10]
+    content = {"date": today, "next": json.loads((ROOT / "next_bcs.json").read_text("utf8")),
+               "notices": notices}
+    file.write_text(json.dumps(content, ensure_ascii=False, indent=1), "utf8", newline="\n")
+
+
 # --- Output ---------------------------------------------------------------
 
 def attempt(name, action, fallback):
@@ -414,6 +458,7 @@ def main(today):
         json.dumps(content, ensure_ascii=False, indent=1), "utf8", newline="\n")
     dates = sorted(f.stem for f in folder.glob("*.json"))[-KEEP_DAYS:]
     (OUT / "index.json").write_text(json.dumps({"dates": dates}), "utf8", newline="\n")
+    next_bcs(today)
 
 
 if __name__ == "__main__":

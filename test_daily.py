@@ -112,5 +112,29 @@ class DailyTest(unittest.TestCase):
             self.assertFalse((Path(folder) / "index.json").exists())
 
 
+class NoticeTest(unittest.TestCase):
+    ROW = """<tr class="table-tr"><!-- <td>x</td>--> <td data-column="title"> {} </td>
+<td><span>২৪-১২-২০২৬</span></td><td><a href="/pages/notices/ক-1">দেখুন</a></td></tr>"""
+
+    def test_only_bcs_notices_are_kept(self):
+        page = self.ROW.format("৫২তম বি.সি.এস. বিজ্ঞপ্তি") + self.ROW.format("নিয়োগপত্র")
+        self.assertEqual(daily.parse_notices(page), [{
+            "title": "৫২তম বি.সি.এস. বিজ্ঞপ্তি", "date": "2026-12-24",
+            "url": "https://bpsc.gov.bd/pages/notices/%E0%A6%95-1"}])
+
+    def test_known_notices_stay_when_the_site_is_down(self):
+        with tempfile.TemporaryDirectory() as folder, \
+                mock.patch.object(daily, "OUT", Path(folder)), \
+                mock.patch.object(daily, "fetch",
+                                  return_value=self.ROW.format("৫২তম বিসিএস").encode()) as fetch:
+            daily.next_bcs("2026-12-24")
+            fetch.side_effect = OSError("down")
+            daily.next_bcs("2026-12-25")
+            content = json.loads((Path(folder) / "bcs.json").read_text("utf8"))
+        self.assertEqual(content["date"], "2026-12-25")
+        self.assertEqual(len(content["notices"]), 1)
+        self.assertGreaterEqual(content["next"]["bcs"], 52)
+
+
 if __name__ == "__main__":
     unittest.main()

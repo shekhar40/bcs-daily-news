@@ -5,6 +5,9 @@ the original reports, opinion headlines, and new words. It runs every morning.
 
 - `docs/index.json` lists the available dates.
 - `docs/daily/YYYY-MM-DD.json` holds one day.
+- `docs/bcs.json` holds what is known about the next BCS. `next_bcs.json` is
+  edited by hand from a named source; titles and links of notices come from the
+  [PSC website](https://bpsc.gov.bd/), at most two requests a day.
 
 Not affiliated with the Bangladesh Public Service Commission.
 
