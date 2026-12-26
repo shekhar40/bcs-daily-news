@@ -1,0 +1,97 @@
+import json
+import random
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+import daily
+
+PAGE = """<div><p><b>Law and crime</b></p><ul>
+<li><a href="/wiki/X">A topic</a><ul>
+<li>A court in <a href="/wiki/Dhaka">Dhaka</a> , Bangladesh gives a sample verdict today. <a class="external text" href="https://example.org/a">(Paper One)</a> <a class="external text" href="https://example.org/b">(Paper Two)</a></li>
+<li>An international sample sentence that is long enough. <a class="external text" href="https://example.org/c">(Paper One)</a></li>
+<li>An international sample sentence that is long enough! <a class="external text" href="https://example.org/d">(Paper Two)</a></li>
+<li>A long sentence that nobody has given any source for.</li>
+</ul></li></ul></div>"""
+
+FEED = """<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
+<item><title>A &amp;#8216;title&amp;#8217;</title><link>https://globalvoices.org/2026/01/02/x/</link><dc:creator>Writer</dc:creator><pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate><content:encoded>&lt;p&gt;secret body drought&lt;/p&gt;</content:encoded></item>
+<item><title>Bad</title><link>javascript:alert(1)</link></item></channel></rss>"""
+
+DROUGHT = """==English==
+===Noun===
+# shortage
+====Translations====
+{{trans-top|shortage}}
+* Bengali: {{t+|bn|খরা}}
+{{trans-bottom}}
+"""
+FREEDOM = """==Assamese==
+===Noun===
+# wrong language
+==Bengali==
+===Noun===
+{{bn-noun}}
+
+# [[independence]], [[free|freedom]]
+#: {{syn|bn|মুক্তি|স্বরাজ}}
+"""
+
+
+class DailyTest(unittest.TestCase):
+    def test_events_are_sourced_sorted_and_deduplicated(self):
+        news = daily.parse_events(PAGE, "2026-01-02")
+        self.assertEqual([n["area"] for n in news], ["bangladesh", "international"])
+        self.assertEqual(news[0]["text"],
+                         "A court in Dhaka, Bangladesh gives a sample verdict today.")
+        self.assertEqual([s["name"] for s in news[0]["sources"]], ["Paper One", "Paper Two"])
+        self.assertEqual((news[0]["section"], news[0]["topic"]), ("Law and crime", "A topic"))
+
+    def test_feed_uses_dhaka_date_and_only_https_links(self):
+        items = daily.parse_feed(FEED, "en")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["date"], "2026-01-03")
+        self.assertEqual(items[0]["title"], "A ‘title’")
+
+    def test_dictionary_parsing(self):
+        self.assertEqual(daily.bengali_translations(DROUGHT, "noun"), ["খরা"])
+        self.assertEqual(daily.bengali_translations(DROUGHT, "verb"), [])
+        self.assertEqual(daily.bengali_entry(FREEDOM),
+                         ("noun", "independence, freedom", ["মুক্তি", "স্বরাজ"], []))
+        self.assertIsNone(daily.bengali_entry("==Bengali==\n===Noun===\n# {{alt form|bn|x}}"))
+
+    def test_used_words_are_not_repeated(self):
+        dictionary = {"drought": {"example": "", "antonyms": []}}
+        for used, expected in ((set(), ["drought"]), ({"drought"}, [])):
+            self.assertEqual(daily.english_words("the drought", dictionary, used,
+                                                 random.Random(1)), expected)
+
+    def test_a_failed_source_is_skipped_and_article_text_is_not_published(self):
+        def fetch(url):
+            if "wikipedia" in url:
+                raise OSError("down")
+            return FEED.encode()
+        with tempfile.TemporaryDirectory() as folder, \
+                mock.patch.object(daily, "OUT", Path(folder)), \
+                mock.patch.object(daily, "fetch", fetch), \
+                mock.patch.object(daily, "wiktionary", lambda titles: {}):
+            daily.main("2026-01-04")
+            text = (Path(folder) / "daily/2026-01-04.json").read_text("utf8")
+            index = json.loads((Path(folder) / "index.json").read_text("utf8"))
+        self.assertEqual(json.loads(text)["news"], [])
+        self.assertTrue(json.loads(text)["opinion"])
+        self.assertNotIn("secret body", text)
+        self.assertEqual(index, {"dates": ["2026-01-04"]})
+
+    def test_nothing_is_published_when_every_source_fails(self):
+        with tempfile.TemporaryDirectory() as folder, \
+                mock.patch.object(daily, "OUT", Path(folder)), \
+                mock.patch.object(daily, "fetch", side_effect=OSError("down")):
+            with self.assertRaises(AssertionError):
+                daily.main("2026-01-04")
+            self.assertFalse((Path(folder) / "index.json").exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

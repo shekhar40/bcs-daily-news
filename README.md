@@ -1,0 +1,30 @@
+# BCS daily content
+
+Builds a small daily study file for the BCS Preparation app: news with links to
+the original reports, opinion headlines, and new words. It runs every morning.
+
+- `docs/index.json` lists the available dates.
+- `docs/daily/YYYY-MM-DD.json` holds one day.
+
+Not affiliated with the Bangladesh Public Service Commission.
+
+## Sources and licences
+
+Only sources that allow republishing are used.
+
+| Source | Used for | Licence |
+|---|---|---|
+| [Wikipedia, Portal:Current events](https://en.wikipedia.org/wiki/Portal:Current_events) | News | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Global Voices](https://globalvoices.org/) | Opinion headlines and links | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| [Open English WordNet 2024](https://en-word.net/) | English words (`dictionary.json`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Wiktionary](https://en.wiktionary.org/) | Bangla words and translations | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+Open English WordNet is derived from Princeton WordNet (© Princeton University).
+`dictionary.json` was filtered by word frequency with
+[wordfreq](https://github.com/rspeer/wordfreq).
+
+The files in `docs/daily` are shared under CC BY-SA 4.0. Items are shortened and
+sorted; citations are kept as links.
+
+Newspaper feeds are not used, because their terms do not clearly allow it.
+Report a problem by opening an issue.
