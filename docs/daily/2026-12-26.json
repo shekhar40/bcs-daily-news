@@ -6,25 +6,8 @@
    "area": "international",
    "subjectId": "pre.international",
    "section": "Armed conflicts and attacks",
-   "topic": "Boko Haram insurgency",
-   "text": "Boko Haram militants attack a Chadian National Army patrol in the Lake Chad region of Chad, killing 56 soldiers and wounding 145 others, while over 200 militants are killed.",
-   "date": "2026-12-25",
-   "sources": [
-    {
-     "name": "AFP via France24",
-     "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
-    }
-   ],
-   "credit": "Wikipedia",
-   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-  },
-  {
-   "id": "wp-2026-12-25-2",
-   "area": "international",
-   "subjectId": "pre.international",
-   "section": "Armed conflicts and attacks",
    "topic": "2026 Yemen offensives, Houthi–Saudi conflict",
-   "text": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring 10.",
+   "text": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring ten others.",
    "date": "2026-12-25",
    "sources": [
     {
@@ -40,7 +23,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
   },
   {
-   "id": "wp-2026-12-25-3",
+   "id": "wp-2026-12-25-2",
    "area": "bangladesh",
    "subjectId": "pre.bangladesh",
    "section": "Armed conflicts and attacks",
@@ -61,7 +44,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
   },
   {
-   "id": "wp-2026-12-25-4",
+   "id": "wp-2026-12-25-3",
    "area": "bangladesh",
    "subjectId": "pre.bangladesh",
    "section": "Armed conflicts and attacks",
@@ -82,7 +65,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
   },
   {
-   "id": "wp-2026-12-25-5",
+   "id": "wp-2026-12-25-4",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Armed conflicts and attacks",
@@ -103,7 +86,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
   },
   {
-   "id": "wp-2026-12-25-6",
+   "id": "wp-2026-12-25-5",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Disasters and accidents",
@@ -114,6 +97,23 @@
     {
      "name": "Reuters",
      "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+  },
+  {
+   "id": "wp-2026-12-25-6",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Disasters and accidents",
+   "topic": "2026–2027 El Niño event",
+   "text": "A Paraguayan Army official reports that storms and floods associated with El Niño have killed at least 28 people nationwide since December 8, while the Paraguay River reaches a record level of 9.02 metres (29.6 ft) in Asunción.",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"
     }
    ],
    "credit": "Wikipedia",
@@ -159,6 +159,23 @@
    "subjectId": "pre.international",
    "section": "Disasters and accidents",
    "topic": "",
+   "text": "Fifteen people are killed when an air ambulance helicopter of the South Sudan Air Force crashes in Tonj East County, Warrap State, South Sudan.",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "name": "ASN",
+     "url": "https://aviation-safety.net/wikibase/589119"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+  },
+  {
+   "id": "wp-2026-12-25-10",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Disasters and accidents",
+   "topic": "",
    "text": "A fire at a retirement home in Porto Belo, Santa Catarina, Brazil, kills 14 people and injures seven others.",
    "date": "2026-12-25",
    "sources": [
@@ -171,7 +188,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
   },
   {
-   "id": "wp-2026-12-25-10",
+   "id": "wp-2026-12-25-11",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Disasters and accidents",
@@ -192,7 +209,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
   },
   {
-   "id": "wp-2026-12-25-11",
+   "id": "wp-2026-12-25-12",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Disasters and accidents",
@@ -209,24 +226,41 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
   },
   {
-   "id": "wp-2026-12-25-12",
+   "id": "wp-2026-12-25-13",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Disasters and accidents",
    "topic": "",
-   "text": "An air ambulance helicopter of the South Sudan Air Force crashes near Romic, South Sudan, killing 15 people.",
+   "text": "Three people are killed in a restaurant fire in Sarajevo, Bosnia and Herzegovina.",
    "date": "2026-12-25",
    "sources": [
     {
-     "name": "ASN",
-     "url": "https://aviation-safety.net/wikibase/589119"
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239?s=1"
     }
    ],
    "credit": "Wikipedia",
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
   },
   {
-   "id": "wp-2026-12-25-13",
+   "id": "wp-2026-12-25-14",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Disasters and accidents",
+   "topic": "",
+   "text": "Ten people are injured in a residential house explosion in Bockau, Saxony, Germany.",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "name": "Merkur",
+     "url": "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+  },
+  {
+   "id": "wp-2026-12-25-15",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Law and crime",
@@ -243,7 +277,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
   },
   {
-   "id": "wp-2026-12-25-14",
+   "id": "wp-2026-12-25-16",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Law and crime",
