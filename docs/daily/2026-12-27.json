@@ -20,6 +20,44 @@
   },
   {
    "id": "wp-2026-12-26-2",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Armed conflicts and attacks",
+   "topic": "2026 Yemen offensives, Houthi–Saudi conflict",
+   "text": "Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen.",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+  },
+  {
+   "id": "wp-2026-12-26-3",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Armed conflicts and attacks",
+   "topic": "2026 Lebanon war",
+   "text": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Hezbollah's chief of staff.",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+  },
+  {
+   "id": "wp-2026-12-26-4",
    "area": "bangladesh",
    "subjectId": "pre.bangladesh",
    "section": "Armed conflicts and attacks",
@@ -36,7 +74,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
   },
   {
-   "id": "wp-2026-12-26-3",
+   "id": "wp-2026-12-26-5",
    "area": "bangladesh",
    "subjectId": "pre.bangladesh",
    "section": "Armed conflicts and attacks",
@@ -53,7 +91,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
   },
   {
-   "id": "wp-2026-12-26-4",
+   "id": "wp-2026-12-26-6",
    "area": "bangladesh",
    "subjectId": "pre.bangladesh",
    "section": "Armed conflicts and attacks",
@@ -70,12 +108,50 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
   },
   {
-   "id": "wp-2026-12-26-5",
+   "id": "wp-2026-12-26-7",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Armed conflicts and attacks",
+   "topic": "2026 United States fuel blockade on Cuba",
+   "text": "The Dominican Republic government seizes 70,000 gallons of fuel from the Comoros Islands-flagged merchant vessel Grace docked in Bajos de Haina, on the suspicion that it was bound for Cuba.",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+  },
+  {
+   "id": "wp-2026-12-26-8",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Business and economy",
+   "topic": "2026 Lebanese protests",
+   "text": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and blockade roads with rubble from South Beirut caused by Israeli airstrikes.",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/hezbollah-supporters-block-beirut-airport-roads-as-anti-govt-protests-resume-1.500796891"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+  },
+  {
+   "id": "wp-2026-12-26-9",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Disasters and accidents",
    "topic": "2026 Bauchi crowd crush",
-   "text": "Twenty women are killed in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
+   "text": "At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
    "date": "2026-12-26",
    "sources": [
     {
@@ -87,7 +163,7 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
   },
   {
-   "id": "wp-2026-12-26-6",
+   "id": "wp-2026-12-26-10",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Disasters and accidents",
@@ -104,7 +180,58 @@
    "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
   },
   {
-   "id": "wp-2026-12-26-7",
+   "id": "wp-2026-12-26-11",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Disasters and accidents",
+   "topic": "",
+   "text": "Seven people are killed in an avalanche and by a falling boulder in Jammu and Kashmir, India.",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "name": "The Standard",
+     "url": "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+  },
+  {
+   "id": "wp-2026-12-26-12",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Disasters and accidents",
+   "topic": "",
+   "text": "Two people are rescued and others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "name": "UrduPoint",
+     "url": "https://www.urdupoint.com/en/pakistan/sharda-bridge-collapse-neelum-river-2320896.html"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+  },
+  {
+   "id": "wp-2026-12-26-13",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Law and crime",
+   "topic": "2026 St. Petersburg, Florida, stabbing",
+   "text": "Three children and a woman are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+  },
+  {
+   "id": "wp-2026-12-26-14",
    "area": "international",
    "subjectId": "pre.international",
    "section": "Politics and elections",
