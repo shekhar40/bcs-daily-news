@@ -31,5 +31,9 @@ Open English WordNet is derived from Princeton WordNet (© Princeton University)
 The files in `docs/daily` are shared under CC BY-SA 4.0. Items are shortened and
 sorted; citations are kept as links.
 
-Newspaper feeds are not used, because their terms do not clearly allow it.
+The public feeds of Dhaka Tribune and The Daily Star and the news site map of
+Samakal are read once a day, in memory, only to see which words they use. No
+headline or text of theirs is stored or published; the meanings come from the
+dictionaries above. Other papers are not read where their terms or robots.txt
+do not allow it.
 Report a problem by opening an issue.

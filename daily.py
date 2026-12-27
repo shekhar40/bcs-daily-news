@@ -257,6 +257,27 @@ def parse_atom(xml, source, limit):
 
 # --- Words ----------------------------------------------------------------
 
+# Read in memory to see which words the papers use; nothing of the text is
+# published. Papers whose terms or robots.txt do not allow this are left out.
+ENGLISH_PAPERS = [
+    "https://www.dhakatribune.com/feed/opinion",
+    "https://www.thedailystar.net/opinion/rss.xml",
+    "https://www.thedailystar.net/opinion/views/rss.xml",
+]
+BANGLA_PAPERS = ["https://samakal.com/news_sitemap.xml"]
+
+
+def paper_text(url):
+    """Titles and short descriptions of a feed or a news site map."""
+    page = re.sub(r"<!\[CDATA\[|\]\]>", " ", fetch(url).decode("utf8", "ignore"))
+    kept = re.findall(r"(?s)<(?:title|description|news:title)>(.*?)</", page)
+    return re.sub(r"<[^>]+>", " ", html.unescape(html.unescape(" \n ".join(kept))))
+
+
+def papers(urls):
+    return " ".join(attempt(f"paper {url}", lambda: paper_text(url), "") for url in urls)
+
+
 def english_words(text, dictionary, used, rng):
     found = {w for w in re.findall(r"\b[a-z]{6,}\b", text)} & dictionary.keys()
     words = sorted(found - used)
@@ -310,8 +331,8 @@ def bengali_entry(wikitext):
     return entry[1].lower(), meaning, related("syn"), related("ant")
 
 
-def pick_english(text, dictionary, used, rng, count=8):
-    candidates = english_words(text, dictionary, used, rng)[:50]
+def pick_english(text, dictionary, used, rng, count=12):
+    candidates = english_words(text, dictionary, used, rng)[:150]
     pages = wiktionary(candidates) if candidates else {}
     words = []
     for word in candidates:
@@ -326,7 +347,7 @@ def pick_english(text, dictionary, used, rng, count=8):
     return words
 
 
-def pick_bangla(text, used, rng, count=5):
+def pick_bangla(text, used, rng, count=8):
     found = sorted(set(re.findall(r"[\u0980-\u09ff]{5,}", text)) - used)
     rng.shuffle(found)
     words, spare = [], []
@@ -442,9 +463,9 @@ def main(today):
     others = attempt("opinion conversation", lambda: parse_atom(fetch(
         "https://theconversation.com/global/articles.atom"), "The Conversation", 15), [])
     words = attempt("words en", lambda: pick_english(
-        " ".join(i["_body"] for i in english), dictionary, used, rng), [])
+        papers(ENGLISH_PAPERS) + " ".join(i["_body"] for i in english), dictionary, used, rng), [])
     words += attempt("words bn", lambda: pick_bangla(
-        " ".join(i["_body"] for i in bangla), used, rng), [])
+        papers(BANGLA_PAPERS) + " ".join(i["_body"] for i in bangla), used, rng), [])
     opinion = {i["id"]: {k: v for k, v in i.items() if k != "_body"}
                for i in (*bangla, *local, *english, *others) if i["id"] not in shown}.values()
     content = {"date": today, "news": news, "history": past,

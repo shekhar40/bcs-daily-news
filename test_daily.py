@@ -80,6 +80,13 @@ class DailyTest(unittest.TestCase):
                          ("noun", "independence, freedom", ["মুক্তি", "স্বরাজ"], []))
         self.assertIsNone(daily.bengali_entry("==Bengali==\n===Noun===\n# {{alt form|bn|x}}"))
 
+    def test_a_paper_gives_its_words_without_markup(self):
+        page = ("<rss><title><![CDATA[Rising <b>drought</b>]]></title>"
+                "<description>&lt;p&gt;Farmers &amp;amp; rain&lt;/p&gt;</description></rss>")
+        with mock.patch.object(daily, "fetch", lambda url: page.encode()):
+            self.assertEqual(daily.paper_text("x").split(),
+                             ["Rising", "drought", "Farmers", "&", "rain"])
+
     def test_used_words_are_not_repeated(self):
         dictionary = {"drought": {"example": "", "antonyms": []}}
         for used, expected in ((set(), ["drought"]), ({"drought"}, [])):
