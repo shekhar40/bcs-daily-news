@@ -1,0 +1,478 @@
+{
+ "date": "2027-01-01",
+ "news": [
+  {
+   "id": "wp-2026-12-31-1",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Armed conflicts and attacks",
+   "topic": "Red Sea crisis, Houthi–Saudi conflict",
+   "text": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+  },
+  {
+   "id": "wp-2026-12-31-2",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Armed conflicts and attacks",
+   "topic": "Sudanese civil war",
+   "text": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322974"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+  },
+  {
+   "id": "wp-2026-12-31-3",
+   "area": "bangladesh",
+   "subjectId": "pre.bangladesh",
+   "section": "Business and economy",
+   "topic": "Economy of Bangladesh",
+   "text": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "name": "The Daily Star",
+     "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
+    },
+    {
+     "name": "bdnews24",
+     "url": "https://bdnews24.com/business/aty6841w1s"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+  },
+  {
+   "id": "wp-2026-12-31-4",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Disasters and accidents",
+   "topic": "2026 Gurez avalanche",
+   "text": "At least 65 people are killed and dozens are reported missing after an avalanche struck in the past days in Gurez, Jammu and Kashmir, India.",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+  },
+  {
+   "id": "wp-2026-12-31-5",
+   "area": "international",
+   "subjectId": "pre.international",
+   "section": "Disasters and accidents",
+   "topic": "",
+   "text": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
+    },
+    {
+     "name": "TRT Haber",
+     "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
+    }
+   ],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+  }
+ ],
+ "history": [
+  {
+   "id": "otd-2027-01-01-2019-0",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "2019",
+   "text": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-2017-1",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "2017",
+   "text": "An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-2011-2",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "2011",
+   "text": "A suicide bombing took place outside a Coptic Orthodox Church in Alexandria, Egypt, following a New Year service, killing 23 people.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-2010-3",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "2010",
+   "text": "A suicide bomber killed 105 spectators at a volleyball game in the Lakki Marwat District of Pakistan.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-2005-4",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "2005",
+   "text": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-1998-5",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "1998",
+   "text": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-1995-6",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "1995",
+   "text": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-1994-7",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "1994",
+   "text": "The revolutionary leftist Zapatista Army of National Liberation initiated twelve days of armed conflict in the Mexican state of Chiapas.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-1978-8",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "1978",
+   "text": "Air India Flight 855 (aircraft pictured) crashed into the Arabian Sea seconds after take-off, killing all 213 people.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-1965-9",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "1965",
+   "text": "The People's Democratic Party of Afghanistan, which later helped the country become a republic, was founded.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-1960-10",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "1960",
+   "text": "Three men were killed and two wounded in a mass shooting at a public house in Sheffield, England.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  },
+  {
+   "id": "otd-2027-01-01-1957-11",
+   "area": "history",
+   "subjectId": "pre.international",
+   "section": "",
+   "topic": "1957",
+   "text": "The revised Thai criminal code came into force, strengthening the law on lèse-majesté in Thailand to include insult and treating it as a crime against national security.",
+   "date": "2027-01-01",
+   "sources": [],
+   "credit": "Wikipedia",
+   "creditUrl": "https://en.wikipedia.org/wiki/January_1"
+  }
+ ],
+ "opinion": [
+  {
+   "id": "gv-globalvoices-org-2026-12-31-preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature",
+   "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+   "author": "Sangita Swechcha",
+   "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+   "language": "en",
+   "source": "Global Voices",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "gv-globalvoices-org-2026-12-31-an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack",
+   "title": "An uneasy calm inside the Cuban city of Matanzas after US attack",
+   "author": "Periodismo de Barrio",
+   "url": "https://globalvoices.org/2026/12/31/an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack/",
+   "language": "en",
+   "source": "Global Voices",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "op-theconversation-com-lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
+   "title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
+   "author": "Darragh O'Sullivan",
+   "url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
+   "language": "en",
+   "source": "The Conversation",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "op-theconversation-com-across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+   "title": "Across Russia and Ukraine, women are leading efforts to bring captured family members home",
+   "author": "Jennifer Mathers",
+   "url": "https://theconversation.com/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+   "language": "en",
+   "source": "The Conversation",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "op-theconversation-com-wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616",
+   "title": "Where’s AI heading in 2027? The trends that may shape the year ahead",
+   "author": "Simon Thorne",
+   "url": "https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616",
+   "language": "en",
+   "source": "The Conversation",
+   "date": "2026-12-16"
+  }
+ ],
+ "words": [
+  {
+   "word": "hurriedly",
+   "language": "en",
+   "pos": "adverb",
+   "meaning": "in a hurried or hasty manner",
+   "synonyms": [
+    "hastily",
+    "in haste"
+   ],
+   "antonyms": [],
+   "example": "the way they buried him so hurriedly was disgraceful",
+   "bangla": [
+    "জলদি"
+   ],
+   "credit": "Open English WordNet, Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/hurriedly"
+  },
+  {
+   "word": "খারাপ",
+   "language": "bn",
+   "pos": "adjective",
+   "meaning": "bad; gone bad; evil",
+   "synonyms": [
+    "বদ",
+    "মন্দ",
+    "নষ্ট"
+   ],
+   "antonyms": [
+    "ভাল"
+   ],
+   "example": "",
+   "bangla": [],
+   "credit": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%E0%A6%96%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%AA"
+  },
+  {
+   "word": "স্কুল",
+   "language": "bn",
+   "pos": "noun",
+   "meaning": "school, academy",
+   "synonyms": [
+    "মকতব",
+    "মাদ্রাসা",
+    "বিদ্যালয়"
+   ],
+   "antonyms": [],
+   "example": "",
+   "bangla": [],
+   "credit": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%81%E0%A6%B2"
+  },
+  {
+   "word": "মিষ্টি",
+   "language": "bn",
+   "pos": "adjective",
+   "meaning": "sweet",
+   "synonyms": [
+    "মিঠা"
+   ],
+   "antonyms": [
+    "টক",
+    "চুকা",
+    "টেঙ্গা"
+   ],
+   "example": "",
+   "bangla": [],
+   "credit": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%E0%A6%AE%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF"
+  },
+  {
+   "word": "আগ্রহ",
+   "language": "bn",
+   "pos": "noun",
+   "meaning": "eagerness, earnestness, zeal",
+   "synonyms": [
+    "ব্যগ্রতা"
+   ],
+   "antonyms": [],
+   "example": "",
+   "bangla": [],
+   "credit": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%E0%A6%86%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%B9"
+  },
+  {
+   "word": "পরিস্থিতি",
+   "language": "bn",
+   "pos": "noun",
+   "meaning": "situation, circumstances",
+   "synonyms": [
+    "অবস্থা"
+   ],
+   "antonyms": [],
+   "example": "",
+   "bangla": [],
+   "credit": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF"
+  },
+  {
+   "word": "অনুযায়ী",
+   "language": "bn",
+   "pos": "adjective",
+   "meaning": "going after, following",
+   "synonyms": [
+    "অনুরূপ"
+   ],
+   "antonyms": [],
+   "example": "",
+   "bangla": [],
+   "credit": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%80"
+  },
+  {
+   "word": "স্থান",
+   "language": "bn",
+   "pos": "noun",
+   "meaning": "location, place, region",
+   "synonyms": [
+    "জায়গা"
+   ],
+   "antonyms": [],
+   "example": "",
+   "bangla": [],
+   "credit": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8"
+  },
+  {
+   "word": "এলাকা",
+   "language": "bn",
+   "pos": "noun",
+   "meaning": "area; field",
+   "synonyms": [],
+   "antonyms": [],
+   "example": "",
+   "bangla": [],
+   "credit": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%E0%A6%8F%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE"
+  }
+ ],
+ "credits": [
+  {
+   "name": "Wikipedia: Portal:Current events",
+   "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Citations moved to links; items sorted into two lists."
+  },
+  {
+   "name": "Wikipedia: Bangladesh by year, Selected anniversaries",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:Selected_anniversaries",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Citations removed; selected by date."
+  },
+  {
+   "name": "The Conversation",
+   "url": "https://theconversation.com/",
+   "licence": "CC BY-ND 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+   "changes": "Headlines and links only."
+  },
+  {
+   "name": "Global Voices",
+   "url": "https://globalvoices.org/",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "changes": "Headlines and links only."
+  },
+  {
+   "name": "Open English WordNet 2024",
+   "url": "https://en-word.net/",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "changes": "Shortened to one sense."
+  },
+  {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Shortened to one sense."
+  }
+ ]
+}
